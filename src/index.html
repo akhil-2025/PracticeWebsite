@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- Title -->
+        <title>Sample website</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="styles.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Celebrating diverse women's fashion with elegant, culturally-inspired dresses. Shop our collection of timeless, globally-influenced styles.">
+        <link rel="icon" type="image/png" href="./images/indeevaram-logo.png">
+
+            <!-- FONT LINK -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+    </head>
+    <body>
+        <h1>Indeevaram</h1>
+        <div id="androcontainer"><img id="andromedapic" src="./images/indeevaram-hero.png"></div>
+
+
+         <!-- About Section -->
+         <section class="about">
+            <h2 class="about-title">About Andromeda</h2>
+            <p class="about-content">Andromeda is a software development company. It makes softwares for 
+                various purposes like Engineering, Math, Space research, Buisness etc.
+                We are also getting into the fields such as data analysis and also artificial intelligence.
+                We have a very creative and hardworking team which is one of the best in the world.
+                We assure you the satisfaction in every area of the products delivered by us.
+            </p>
+         </section>
+
+         <!-- Courses Section -->
+         <section class="courses-container">
+            <div class="courses-description">
+            We now offer the following courses
+            <span>
+                <ol class="courses-list">
+                    <li><a href="https://www.manoramaonline.com/" target="_blank">Full Stack Development Bootcamp</a></li>
+                    <li><a href="https://www.zudio.com/" target="_blank">Data Science Bootcamp</a></li>
+                    <li><a href="https://peterengland.abfrl.in/" target="_blank">Game Development Bootcamp</a></li>
+                </ol>
+            </span>
+            </div>
+            <div class="courses-team-image">
+                <img id="courses-image" src="./images/indeevaram-meta.png" alt="about image">
+            </div>
+         </section>
+
+         <!-- Job Opportunities Section -->
+          <section>
+            <h1>Job Opportunities</h1>
+            <a class="apply-button">Apply</a><h2 class="job-heading">Front End Developer</h2><h3>Bengaluru, India</h3>
+            <a class="apply-button">Apply</a><h2 class="job-heading">Full Stack Developer</h2><h3>New Delhi, India</h3>
+            <a class="apply-button">Apply</a><h2 class="job-heading">Data Scientiest</h2><h3>San Francisco, USA</h3>
+          </section>
+
+          <!-- Job Table -->
+           <h1>All time greats</h1>
+           <section id="tennis">
+            <table id="tennis-table">
+                <tr class="table-row-header">
+                    <th rowspan="2">Sl No</th>
+                    <th colspan="2">Player Name</th>
+                    <th rowspan="2">Playing Style</th>
+                    <th rowspan="2">Favourite Surface</th>
+                    <th rowspan="2">Rank</th>
+                    <th rowspan="2">No of Grand Slams</th>
+                </tr>
+                <tr class="table-row-header">
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                </tr>
+                <tr class="table-row-data">
+                    <!-- Player 1 -->
+                    <td>1</td>
+                    <td >Roger</td><td >Federer</td>
+                    <td >Aggressive, All round</td>
+                    <td >Grass</td>
+                    <td >1</td>
+                    <td >20</td>
+                </tr>
+                    <!-- Player 2 -->
+                <tr class="table-row-data">
+                    <td>2</td>
+                    <td >Rafael</td><td >Nadal</td>
+                    <td >Defensive, Baseline</td>
+                    <td >Clay</td>
+                    <td >3</td>
+                    <td >22</td>
+                </tr>
+                <!-- Player 3 -->
+                <tr class="table-row-data">
+                    <td>3</td>
+                    <td >Novak</td><td >Djokovic</td>
+                    <td >Aggressive, Baseline</td>
+                    <td >Hard</td>
+                    <td >2</td>
+                    <td >24</td>
+                </tr>
+                <!-- Player 4 -->
+                    <tr class="table-row-data">
+                    <td>4</td>
+                    <td >Pete</td><td >Sampras</td>
+                    <td >Aggressive, Serve and Volley</td>
+                    <td >Hard</td>
+                    <td >4</td>
+                    <td >14</td>
+                </tr>
+            </table>
+           </section>
+
+           <!-- FORMS -->
+            <div>Submit your application</div>
+            <form id="application-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="Full Name" required>
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="text" id="email" name="email-id" required>
+                </div>
+                <div class="form-group">
+                    <br>
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" name="Date of Birth" required>
+                </div>
+
+                <div id="form-group">
+                    <br>
+                    <label for="ph">Phone Number</label>
+                    <input type="number" id="ph" name="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <br>
+                    <label for="position">Position Applied For</label>
+                    <select id="position" name="Position Applied For">
+                        <option value="">Select position</option>
+                        <option value="frontend developer">Front End Developer</option>
+                        <option value="Full Stack Engineer">Full Stack Engineer</option>
+                        <option value="Data Analyst">Data Analyst</option>
+                    </select>
+                </div>
+                <!-- UPLOAD FILE -->
+                <div class="form-group">
+                    <br>
+                    <label for="resume">Upload Resume</label>
+                    <input id="resume" type="file" accept=".pdf,.doc,.docx" required> 
+
+                </div>
+                <!-- COVER LETTER -->
+                 <div class="form-group">
+                    <label for="cover-letter">Cover Letter</label>
+                    <textarea id="cover-letter" name="cover letter" rows="5"
+                    required placeholder="Explain what makes you suitable for the job"></textarea>
+                 </div>
+                 <!-- CHECKBOX -->
+                  <div class="form-group">
+                    <br>
+                    <label for="terms">
+                        <input type="checkbox" id="terms" name="terms">
+                        I agree to the terms and conditions
+                    </label>
+                  </div>
+                  <!-- SUBMIT -->
+                   <div class="form-group">
+                    <br>
+                        <input type="submit" value="Submit Application">
+                   </div>
+            </form>
+    </body>
+</html>
